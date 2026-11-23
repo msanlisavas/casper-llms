@@ -148,7 +148,7 @@ fetch, grouped into sections.
 | [`odra/llms.txt`](odra/llms.txt) | 56 | Documentation for Odra, the Rust framework for writing, testing and deploying Casper smart contracts |
 | [`casper-x402/llms.txt`](casper-x402/llms.txt) | 21 | The x402 pay-per-request protocol on Casper |
 | [`casper-governance/llms.txt`](casper-governance/llms.txt) | 10 | The proposal texts of the Casper Network's on-chain validator votes |
-| [`casper-agent-tools/llms.txt`](casper-agent-tools/llms.txt) | 31 | Agent skills, MCP servers and plugins for Casper |
+| [`casper-agent-tools/llms.txt`](casper-agent-tools/llms.txt) | 38 | Agent skills, MCP servers and plugins for Casper |
 <!-- indexes:end -->
 
 Point a tool at any raw file, e.g.
