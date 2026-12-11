@@ -527,37 +527,6 @@
       "install": "npx -y mrmainspring@0.3.11 setup"
     },
     {
-      "id": "sluice-casper-events",
-      "name": "Sluice",
-      "kind": "mcp-server",
-      "publisher": {
-        "name": "Unity Nodes",
-        "url": "https://github.com/UnityNodes"
-      },
-      "description": "Push-based on-chain event service for Casper testnet: JSON-predicate subscriptions deliver matching events to a webhook or to an AI agent via MCP. The hosted MCP has read-only delivery-feed tools; subscribe and cancel run in a local stdio server that signs with your own key.",
-      "url": "https://sluice.unitynodes.com/mcp",
-      "hosting": "hosted",
-      "transport": [
-        "streamable-http",
-        "stdio"
-      ],
-      "auth": [
-        "none"
-      ],
-      "pricing": "free-and-paid",
-      "pricingNote": "The hosted MCP tools are free with no account. Subscriptions prepay CSPR into an on-chain escrow; each webhook delivery costs 1 CSPR, the rest is refunded on cancel. Testnet only.",
-      "networks": [
-        "casper:casper-test"
-      ],
-      "docs": {
-        "fetch": "https://raw.githubusercontent.com/UnityNodes/Sluice/main/README.md",
-        "cite": "https://github.com/UnityNodes/Sluice"
-      },
-      "source": "https://github.com/UnityNodes/Sluice",
-      "license": "MIT",
-      "install": "claude mcp add --transport http sluice https://sluice.unitynodes.com/mcp"
-    },
-    {
       "id": "casper-testnet-deploy-skill",
       "name": "Casper testnet deploy skill (casper-js-sdk)",
       "kind": "agent-skill",
