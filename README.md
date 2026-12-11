@@ -54,7 +54,6 @@ yours, see [CONTRIBUTING.md](CONTRIBUTING.md#listing-an-ai-capability).
 | [CSPR.cloud MCP server](directory.md#csprcloud-mcp-server) | MCP server | MAKE Software | API key; free and paid |
 | [CSPR.trade MCP server](directory.md#csprtrade-mcp-server) | MCP server | MAKE Software | no key; free |
 | [Mr Mainspring](directory.md#mr-mainspring) | MCP server | Micoh18 | no key; free |
-| [Sluice](directory.md#sluice) | MCP server | Unity Nodes | no key; free and paid |
 | [Casper testnet deploy skill (casper-js-sdk)](directory.md#casper-testnet-deploy-skill-casper-js-sdk) | Agent skill | TerexitariusStomp | Free |
 | [CSPR.click SDK integration skill](directory.md#csprclick-sdk-integration-skill) | Agent skill | MAKE Software | Free and paid |
 | [CSPR.cloud AI skill](directory.md#csprcloud-ai-skill) | Agent skill | MAKE Software | Free and paid |
@@ -92,17 +91,17 @@ Each guide names what it was verified against, and the weekly check flags it whe
 moves.
 
 <!-- guides:start -->
-- [AstralBeam, the Casper-EVM bridge: launch status, roadmap, audit and public testnet](guides/astralbeam.md). Verified against astralbeam.io shell-0d177dc86bed, testnet.astralbeam.io shell-624443a40eb2 and docs.astralbeam.io 2026.09.21 on 2026-09-23.
+- [AstralBeam, the Casper-EVM bridge: launch status, roadmap, audit and public testnet](guides/astralbeam.md). Verified against astralbeam.io shell-85b63ebcc495, testnet.astralbeam.io shell-cd74d0f396a1 and docs.astralbeam.io 2026.12.09 on 2026-12-12.
 - [Where the Casper 2.0 docs differ from mainnet today](guides/casper-2.0-docs-vs-mainnet.md). Verified against casper-node v2.2.2 and docs.casper.network 2.0.0 on 2026-09-11.
 - [What changed in Casper 2.1 and 2.2](guides/casper-2.1-and-2.2.md). Verified against casper-node v2.2.2 on 2026-09-11.
 - [casper-client 5.x: sending transactions on Casper 2.x](guides/casper-client-5.md). Verified against casper-client-rs v5.0.1 and casper-node v2.2.2 on 2026-09-11.
 - [The Casper ecosystem in 2026: exchanges, wallets, live and dead projects, Prove AI, grants and network incidents](guides/casper-ecosystem-2026.md). Verified against casper-node v2.2.2 and docs.casper.network 2.0.0 on 2026-09-23.
 - [Casper execution errors: decoding ApiError codes, system-contract errors and rejected transactions](guides/casper-error-codes.md). Verified against casper-node v2.2.2, casper-client-rs v5.0.1, casper-sidecar v2.1.0 and docs.casper.network 2.0.0 on 2026-09-23.
 - [Casper governance: validator votes CVV001 to CVV010, the Casper Association and its published accounts](guides/casper-governance.md). Verified against casper-node v2.2.2 on 2026-09-23.
-- [Liquid staking and DeFi on Casper: sCSPR, WCSPR, CSPR.trade, Styks, Friendly Market and csprUSD](guides/casper-liquid-staking-and-defi.md). Verified against casper-node v2.2.2, docs.casper.network 2.0.0, liquid-staking-contracts 2026.07.20, casper-trade 2026.08.13, styks 2026.07.13, wcspr 2026.07.13, cspr-trade-mcp v0.6.0, docs.friendly.market 2025.09.12 and docs.astralbeam.io 2026.09.21 on 2026-09-23.
+- [Liquid staking and DeFi on Casper: sCSPR, WCSPR, CSPR.trade, Styks, Friendly Market and csprUSD](guides/casper-liquid-staking-and-defi.md). Verified against casper-node v2.2.2, docs.casper.network 2.0.0, liquid-staking-contracts 2026.07.20, casper-trade 2026.11.10, styks 2026.07.13, wcspr 2026.07.13, cspr-trade-mcp v0.6.0, docs.friendly.market 2025.09.12 and docs.astralbeam.io 2026.12.09 on 2026-12-12.
 - [Casper roadmap and EVM status: the Casper Manifest item by item against mainnet](guides/casper-roadmap-and-evm.md). Verified against casper-node v2.2.2 and casper-client-rs v5.0.1 on 2026-09-23.
-- [Casper Wallet: setup, recovery, dApps, Ledger, swap and scam safety](guides/casper-wallet.md). Verified against casper-wallet v2.8.0, casper-node v2.2.2 and docs.casper.network 2.0.0 on 2026-09-23.
-- [CSPR.name: registering, renewing and resolving .cspr names](guides/cspr-name.md). Verified against cspr-name-contracts 2026.06.23 on 2026-09-12.
+- [Casper Wallet: setup, recovery, dApps, Ledger, swap and scam safety](guides/casper-wallet.md). Verified against casper-wallet v2.9.0, casper-node v2.2.2 and docs.casper.network 2.0.0 on 2026-12-12.
+- [CSPR.name: registering, renewing and resolving .cspr names](guides/cspr-name.md). Verified against cspr-name-contracts 2026.11.10 on 2026-12-12.
 <!-- guides:end -->
 
 ## Plugins and the casper skill

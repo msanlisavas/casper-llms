@@ -288,21 +288,6 @@ Stdio MCP server that gives agents hashed, verifiable memory, an encrypted local
 - **Source:** https://github.com/Micoh18/Mr-Mainspring (MIT)
 - **Install:** `npx -y mrmainspring@0.3.11 setup`
 
-### Sluice
-
-Push-based on-chain event service for Casper testnet: JSON-predicate subscriptions deliver matching events to a webhook or to an AI agent via MCP. The hosted MCP has read-only delivery-feed tools; subscribe and cancel run in a local stdio server that signs with your own key.
-
-- **Endpoint:** https://sluice.unitynodes.com/mcp
-- **Hosting:** Hosted
-- **Transport:** Streamable HTTP, stdio
-- **Authentication:** no key
-- **Pricing:** Free and paid - The hosted MCP tools are free with no account. Subscriptions prepay CSPR into an on-chain escrow; each webhook delivery costs 1 CSPR, the rest is refunded on cancel. Testnet only.
-- **Networks:** testnet
-- **Publisher:** [Unity Nodes](https://github.com/UnityNodes)
-- **Documentation:** https://github.com/UnityNodes/Sluice
-- **Source:** https://github.com/UnityNodes/Sluice (MIT)
-- **Install:** `claude mcp add --transport http sluice https://sluice.unitynodes.com/mcp`
-
 ## Agent skills
 
 ### Casper testnet deploy skill (casper-js-sdk)
