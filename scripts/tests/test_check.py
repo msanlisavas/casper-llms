@@ -60,7 +60,10 @@ class ProbeTests(unittest.TestCase):
         self.assertIn("https://api.nuget.org/v3-flatcontainer/cspr.cloud.net/index.json", seen)
 
     def test_a_self_hosted_server_is_checked_by_its_repository_not_probed(self):
-        get = lambda url, api=False: (200, "", '{"archived": true}') if "api.github.com" in url else (200, "", "")  # noqa: E731
+        # The exact URL, not "api.github.com" anywhere in it: a substring match is true of
+        # https://evil.example/api.github.com too (CodeQL py/incomplete-url-substring-sanitization).
+        api_url = "https://api.github.com/repos/example/server"
+        get = lambda url, api=False: (200, "", '{"archived": true}') if url == api_url else (200, "", "")  # noqa: E731
         self_hosted = dict(MCP, hosting="self-hosted", transport=["stdio", "streamable-http"],
                            url="https://github.com/example/server", source="https://github.com/example/server")
         self.assertIn("repository is archived", check.probe_entry(self_hosted, get, refuse_post, ok_fetch))
